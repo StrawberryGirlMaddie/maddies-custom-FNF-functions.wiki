@@ -39,10 +39,8 @@ the operations can be:
 
 example:
 
-`
-if checkForBars('>', 2) then  
+`if checkForBars('>', 2) then`
 
-    --this code only runs if the current bar amount is bigger than 2  
+    `--this code only runs if the current bar amount is bigger than 2`
 
-end  
-`
+`end`
