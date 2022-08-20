@@ -41,6 +41,8 @@ example:
 
 `
 if checkForBars('>', 2) then  
+
     --this code only runs if the current bar amount is bigger than 2  
+
 end  
 `
