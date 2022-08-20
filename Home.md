@@ -1,1 +1,1 @@
-Welcome to the maddies-custom-FNF-functions wiki!
+this is where i'll post instructions on how to use every single one of my scripts.
